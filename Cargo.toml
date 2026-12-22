@@ -1,0 +1,21 @@
+[package]
+name = "animationapp"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[features]
+default = ["desktop"]
+desktop = ["dep:eframe", "dep:rfd"]
+
+[dependencies]
+anyhow = "1"
+png = "0.18"
+image = { version = "0.25.10", default-features = false, features = ["jpeg", "png"] }
+eframe = { version = "0.31.1", default-features = false, features = ["default_fonts", "glow", "x11", "wayland"], optional = true }
+glam = { version = "0.30", features = ["serde"] }
+gltf = { version = "1.4.1", default-features = false, features = ["names", "utils"] }
+rfd = { version = "0.15", optional = true }
+serde = { version = "1", features = ["derive", "rc"] }
+serde_json = "1"
+tempfile = "3"

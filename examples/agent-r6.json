@@ -1,0 +1,4 @@
+{
+  "rig": "R6", "fps": 12,
+  "shots": [{"frame": 0, "rotate_deg": {"Right Arm": [0, 0, 35]}}]
+}

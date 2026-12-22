@@ -1,0 +1,14 @@
+{
+  "rig": "R15", "fps": 12, "smooth": true,
+  "hinges": [
+    {"joint": "LeftLowerArm", "turn_axis": "Y", "steps": 1, "axis": "X", "limits": [0, 125]}
+  ],
+  "shots": [
+    {"frame": 0, "ik_m": {"LeftHand": [0, 0.19, -0.20]}},
+    {"frame": 3, "ik_m": {"LeftHand": [0, 0.33, -0.22]}},
+    {"frame": 6, "ik_m": {"LeftHand": [0, 0, 0]}},
+    {"frame": 9, "ik_m": {"LeftHand": [0, 0.595, 0]}},
+    {"frame": 12, "ik_m": {"LeftHand": [0, 0.19, -0.20]}},
+    {"frame": 3, "ik_m": {"LeftHand": [0, 0.08, -0.14]}}
+  ]
+}
