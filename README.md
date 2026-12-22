@@ -8,6 +8,8 @@ The source and examples are in this repository. No access to a separate project 
 
 ## Build and run
 
+For a prebuilt Windows x64 package, download the ZIP from [Releases](https://github.com/erasil2/AnimationApp/releases), extract it to a permanent directory and run `animationapp.exe`. The ZIP includes the executable, examples and documentation. Windows x64 was tested on the build machine; the package has not been verified on a clean Windows installation.
+
 Install [Rust and Cargo](https://www.rust-lang.org/tools/install) and Git. On Windows, use a Rust toolchain with Visual Studio C++ Build Tools and a Windows SDK, or a compatible GNU toolchain. The GUI requires a graphical session and OpenGL. Other platforms need the system libraries required by their Rust desktop toolchain.
 
 Clone the repository and build it:
