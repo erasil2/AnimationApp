@@ -9,6 +9,8 @@ codex mcp list
 codex mcp get animationapp
 ```
 
+If using the prebuilt Windows package, run PowerShell in the extracted folder and set `$exe = (Resolve-Path .\animationapp.exe).Path` before the `codex mcp add` command instead.
+
 On macOS or Linux use the absolute path to `target/debug/animationapp`. This configures a local stdio server. To limit configuration to a project, the equivalent trusted project `.codex/config.toml` entry is:
 
 ```toml

@@ -10,6 +10,8 @@ claude mcp add --transport stdio animationapp -- $exe --headless-mcp
 claude mcp list
 ```
 
+If using the prebuilt Windows package, run PowerShell in the extracted folder and set `$exe = (Resolve-Path .\animationapp.exe).Path` before the `claude mcp add` command instead.
+
 For macOS or Linux, replace the executable with the absolute path to `target/debug/animationapp`. The binary must be executable and any platform build dependencies must be installed.
 
 The server is a local process. `--headless-mcp` has its own project state. To share state with an editor window, configure `--mcp` instead and use the window launched by that server. After changing the server command or rebuilding, reconnect or restart the client. Check `get_project` before replacing a project and preserve unsaved changes.
